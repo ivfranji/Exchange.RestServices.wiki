@@ -4,8 +4,17 @@ Simplest form of instantiating ExchangeService session is by providing BearerTok
 
 ```csharp
 
-ExchangeService exchangeService = new ExchangeService(
-  "<bearer token>", 
-  "test@test.com");
+ExchangeService exchangeService = new ExchangeService("<bearer token>", "test@test.com");
+
+UserAgent                  : ExchangeRestClient
+Url                        : https://graph.microsoft.com/beta
+TraceEnabled               : False
+TraceFlags                 : None
+TraceListener              : DefaultTraceListener
+HttpResponseHeaders        :
+ProxyServer                :
+MailboxId                  : ivfranji@microsoft.com
+AuthorizationTokenProvider : SimpleAuthorizationTokenProvider
+Preferences                : {}
 
 ```
