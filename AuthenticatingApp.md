@@ -1,4 +1,4 @@
-This article assumes that application has been registered in Azure. See this link for more information -> [Registering application](https://github.com/ivfranji/Microsoft.RestServices/wiki/Registering-application-in-Azure-AD)
+This article assumes that application has been registered in Azure. See this link for more information -> [Registering application](https://github.com/ivfranji/Microsoft.RestServices/wiki/RegisteringApp)
 
 Once Azure Application has been setup and configured for consuming Exchange REST Api, easiest was to authenticate is by implementing IAuthorizationTokenProvider interface.
 
@@ -89,7 +89,7 @@ internal class TestAuthenticationProvider : IAuthorizationTokenProvider
     {
         string token = this.GetToken();
         return new AuthenticationHeaderValue(
-            this.Scheme, 
+            "Bearer", 
             token);
     }
 }
