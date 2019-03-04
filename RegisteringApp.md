@@ -115,3 +115,5 @@ New-ExchangeServiceCertificate -Name "ExchangeRestApiAccess"
 Above command will output key credentials blob which needs to be added in "keyCredentials" under Azure App manifest:
 
 [[https://raw.githubusercontent.com/wiki/ivfranji/Microsoft.RestServices/Images/PortalAzureAppRequiredIManifest.png|alt=octocat]]
+
+Article 
