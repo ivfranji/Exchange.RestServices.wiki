@@ -1,1 +1,1 @@
-Welcome to the Microsoft.RestServices wiki!
+Welcome to the Exchange.RestServices wiki!
